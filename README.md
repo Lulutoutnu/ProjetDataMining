@@ -20,8 +20,8 @@ en trois classes (animal, contour, fond), à partir du jeu Oxford-IIIT Pet
 ## Structure
 
 ```
-data/raw/        archives téléchargées (non versionnées)
-data/processed/  données extraites (non versionnées)
+data/images/       photos (jpg) du jeu Oxford-IIIT Pet
+data/annotations/  masques (trimaps), listes train/val/test
 notebooks/       exploration uniquement (EDA)
 src/             pipeline ML (scripts .py)
 reports/         rapport PDF et figures
@@ -35,14 +35,8 @@ source .venv/bin/activate        # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Données
+les données sont versionnées dans le dépôt (data/), source : https://www.robots.ox.ac.uk/~vgg/data/pets/.
 
-Télécharger `images.tar.gz` et `annotations.tar.gz` (Oxford-IIIT Pet,
-https://www.robots.ox.ac.uk/~vgg/data/pets/) et les placer dans `data/raw/`, puis :
-
-```bash
-python -m src.data --extract
-```
 
 ## Entraînement
 
