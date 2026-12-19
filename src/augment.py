@@ -5,6 +5,7 @@ doit être appliquée au masque. Les transformations de couleur ne touchent
 que l'image. L'augmentation s'applique uniquement au jeu d'entraînement.
 """
 
+from src.config import IMAGE_SIZE, NORM_MEAN, NORM_STD
 
 def get_train_transforms(image_size: int):
     """TODO : flips, rotations légères, variations de luminosité, redimensionnement."""
