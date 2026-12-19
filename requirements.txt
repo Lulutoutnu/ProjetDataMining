@@ -12,3 +12,4 @@ matplotlib>=3.8
 seaborn>=0.13
 jupyter>=1.0
 ruff>=0.3
+pytest>=8.0
