@@ -1,6 +1,4 @@
-# Données (trop lourdes pour Git)
-data/raw/
-data/processed/
+# Archives de données (les données extraites sont dans data/)
 *.tar.gz
 
 # Python
